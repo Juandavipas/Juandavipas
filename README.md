@@ -90,7 +90,6 @@ Cuando no estoy aquí ando viendo anime o jugando. Fan de Ado. 🐰
 > *The Quintessential Quintuplets* (Ichika, Nino, Miku, Yotsuba, Itsuki).
 > Chat con tutoras, lecciones, cuestionarios, apuntes, matemáticas, física, química,
 > temporizador, racha de estudio, EXP y lecciones en video.
-> Voces clonadas de cada tutora vía Fish Audio.
 >
 > `React` `TypeScript` `Vite` `Node/Express` `Firebase` `AlwaysData`
 >
