@@ -1,6 +1,8 @@
 <div align="center">
 
-# Juandavipas 🎵
+# 🎮 Developer, Gamer & Anime Enjoyer
+
+**Estudiante de Ing. Sistemas en las UTS 📍 Colombia 🇨🇴**
 
 [![Discord](https://img.shields.io/badge/Discord-.juandavipas.-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
 
