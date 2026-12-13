@@ -15,8 +15,7 @@
 Estudiante de sistemas apasionado por el software de alto rendimiento.
 Me gusta construir cosas que yo mismo uso — aplicaciones rápidas y sin overhead.
 
-Cuando no estoy codificando ando viendo anime o jugando.
-Fan de Seishun Buta Yarou. 🐰
+Cuando no estoy aquí ando viendo anime o jugando. Fan de Ado. 🐰
 
 <br clear="right"/>
 
@@ -64,9 +63,10 @@ Fan de Seishun Buta Yarou. 🐰
 ### 🎧 Proyectos en foco
 
 **SwiftTube** `Rust`
-> Reproductor de música para Windows. GPU-rendered, temas animados,
-> letras sincronizadas y soporte de música local.
-> Basado en [Mochy Desktop](https://github.com/ryukeicii/Mochy-Desktop).
+> Reproductor de música para Windows con temas de anime —
+> Hatsune Miku, Ado, Marin Kitagawa, Mai Sakurajima y más.
+> GPU-rendered, letras sincronizadas, figuras animadas y música local.
+> Fork personalizado de [Mochy Desktop](https://github.com/ryukeicii/Mochy-Desktop).
 
 ---
 
