@@ -83,6 +83,23 @@ Cuando no estoy aquí ando viendo anime o jugando. Fan de Ado. 🐰
 
 ---
 
+### 🌸 Proyecto web
+
+**Quintillizas Club Estudio** · [club-quintillizas.alwaysdata.net](https://club-quintillizas.alwaysdata.net)
+> Plataforma de estudio con cinco tutoras virtuales inspiradas en
+> *The Quintessential Quintuplets* (Ichika, Nino, Miku, Yotsuba, Itsuki).
+> Chat con tutoras, lecciones, cuestionarios, apuntes, matemáticas, física, química,
+> temporizador, racha de estudio, EXP y lecciones en video.
+> Voces clonadas de cada tutora vía Fish Audio.
+>
+> `React` `TypeScript` `Vite` `Node/Express` `Firebase` `AlwaysData`
+>
+> Apoya el proyecto → [Ko-fi](https://ko-fi.com/quinticlub) · Wompi
+>
+> *Proyecto fan — no afiliado ni respaldado por los titulares de derechos.*
+
+---
+
 <div align="center">
   <sub>Construyendo desde Colombia 🇨🇴 · <code>.juandavipas.</code></sub>
 </div>
