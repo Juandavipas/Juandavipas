@@ -1,8 +1,6 @@
 <div align="center">
 
-# こんにちは, soy Juandavipas 👾
-
-**`Estudiante de Ing. Sistemas · Gamer · Anime enjoyer · Construyendo cosas`**
+# Juandavipas 🎵
 
 [![Discord](https://img.shields.io/badge/Discord-.juandavipas.-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
 
@@ -10,19 +8,15 @@
 
 ---
 
-<img src="rem.gif" width="145" align="right" alt="Rem — Re:Zero"/>
+<img src="ado.gif" width="130" align="right" alt="Ado"/>
 
 ### 🎮 Sobre mí
 
-```
-  Estudiante de sistemas que convierte cafeína en código.
-  Gamer de corazón, anime siempre en la cabeza.
-  Si algo no existe y lo necesito, lo construyo.
-```
+Estudiante de sistemas apasionado por el software de alto rendimiento.
+Me gusta construir cosas que yo mismo uso — aplicaciones rápidas y sin overhead.
 
-Apasionado por el software que se siente *rápido* — sin Electron, sin overhead, sin excusas.
-Cuando no estoy frente al código estoy jugando o en el episodio 47 de algún anime que
-*"solo iba a empezar"*. 🌸
+Cuando no estoy codificando ando viendo anime o jugando.
+Fan de Seishun Buta Yarou. 🐰
 
 <br clear="right"/>
 
@@ -43,18 +37,34 @@ Cuando no estoy frente al código estoy jugando o en el episodio 47 de algún an
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-**Herramientas**
+---
+
+### 🤖 Herramientas de trabajo
+
+**Codificación Asistida**
+
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=github&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-1a1a2e?style=for-the-badge&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logoColor=white)
+![Harness](https://img.shields.io/badge/Harness-00ADE4?style=for-the-badge&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-FF6B6B?style=for-the-badge&logoColor=white)
+
+**Testing de APIs**
+
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+**Control de Versiones**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 ---
 
-### 🎵 Proyectos en foco
+### 🎧 Proyectos en foco
 
-🎧 **SwiftTube** — `Rust`
-> Reproductor de música para Windows. Renderizado con GPU, temas animados,
+**SwiftTube** `Rust`
+> Reproductor de música para Windows. GPU-rendered, temas animados,
 > letras sincronizadas y soporte de música local.
 > Basado en [Mochy Desktop](https://github.com/ryukeicii/Mochy-Desktop).
 
