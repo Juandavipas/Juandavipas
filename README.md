@@ -17,7 +17,7 @@
 Estudiante de sistemas apasionado por el software de alto rendimiento.
 Me gusta construir cosas que yo mismo uso — aplicaciones rápidas y sin overhead.
 
-Cuando no estoy aquí ando viendo anime o jugando. Fan de Ado. 🐰
+Cuando no estoy aquí ando viendo anime o jugando. Fan de Ado. 💙🌹
 
 <br clear="right"/>
 
